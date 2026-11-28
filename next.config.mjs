@@ -1,9 +1,9 @@
-// The site is served at the root of velvetpalms.beamxsolutions.com.
-// To serve it under a path instead (e.g. beamxsolutions.com/velvetpalms), set NEXT_PUBLIC_BASE_PATH=/velvetpalms.
+// The site is served at the root of velvetpalmrestaurant.com.
+// To serve it under a path instead (e.g. example.com/velvetpalm), set NEXT_PUBLIC_BASE_PATH=/velvetpalm.
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
 
 // Extra hosts allowed to submit the booking forms. Only needed if another site proxies to this one
-// (e.g. ALLOWED_ORIGINS=beamxsolutions.com); the site's own domain is always allowed.
+// (e.g. ALLOWED_ORIGINS=example.com); the site's own domain is always allowed.
 const allowedOrigins = (process.env.ALLOWED_ORIGINS ?? '')
   .split(',').map((s) => s.trim()).filter(Boolean);
 

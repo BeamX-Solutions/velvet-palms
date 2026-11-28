@@ -7,10 +7,10 @@ type BrandLogoProps = {
 };
 
 /**
- * Official Velvet Palms logo. The artwork lives in /public/brand as vector SVGs
+ * Official Velvet Palm logo. The artwork lives in /public/brand as vector SVGs
  * traced from the original logo, so it stays sharp at any size. Do not redraw it here.
  */
-export default function BrandLogo({ className, compact = false, title = 'Velvet Palms Restaurant and Lounge' }: BrandLogoProps) {
+export default function BrandLogo({ className, compact = false, title = 'Velvet Palm Restaurant and Lounge' }: BrandLogoProps) {
   if (compact) {
     return (
       // eslint-disable-next-line @next/next/no-img-element

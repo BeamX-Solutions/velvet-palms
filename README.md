@@ -1,11 +1,11 @@
-# Velvet Palms: Restaurant & Lounge website
+# Velvet Palm: Restaurant & Lounge website
 
-A single-page site for Velvet Palms (Awka) with a free reservation system for Opening Night,
+A single-page site for Velvet Palm (Awka) with a free reservation system for Opening Night,
 capped at 100 seats.
 
-**Stack:** Next.js 15 (App Router) · Postgres (Supabase) · Resend (email) · Netlify (hosting)
+**Stack:** Next.js 15 (App Router) · Postgres (Supabase) · Resend (email) · Vercel (hosting)
 
-**Live at:** https://velvetpalms.beamxsolutions.com (Netlify)
+**Live at:** https://velvetpalmrestaurant.com (Vercel)
 
 ## What's included
 
@@ -42,12 +42,12 @@ npm run dev                       # http://localhost:3000
    - Run `npm run db:setup` with that URL in `.env.local`, or paste `db/schema.sql` into the Supabase SQL editor.
 2. **Email: Resend** (optional but recommended)
    - Create an account at resend.com, verify the restaurant's domain, create an API key.
-   - Set `RESEND_API_KEY` and `EMAIL_FROM` (e.g. `Velvet Palms <reservations@velvetpalms.com>`).
+   - Set `RESEND_API_KEY` and `EMAIL_FROM` (e.g. `Velvet Palm <info@velvetpalmrestaurant.com>`).
    - Without a key, bookings still work; the email is skipped and the guest saves their ticket page.
-3. **Hosting: Netlify**
+3. **Hosting: Vercel**
    - See *Hosting* at the end of this file.
 
-> `SITE_URL` must be the live address (`https://velvetpalms.beamxsolutions.com`) before guests book: it is baked into the QR codes and emails.
+> `SITE_URL` must be the live address (`https://velvetpalmrestaurant.com`) before guests book: it is baked into the QR codes and emails.
 
 ## Editing content
 - **Event details** (date, dress code, address, phone, Instagram): `lib/config.ts`
@@ -62,24 +62,16 @@ npm run dev                       # http://localhost:3000
 - [ ] Real photos and final menu
 - [ ] Strong `ADMIN_PASSWORD` for the built-in owner login (keep it to the organisers)
 - [ ] Run `npm run db:setup` once to create the `staff` table, then add each person at `/admin/staff`
-- [ ] Domain bought, `SITE_URL` updated, Resend domain verified
+- [x] Domain: velvetpalmrestaurant.com, live on Vercel
+- [ ] `SITE_URL` set in Vercel, Resend domain verified
 - [ ] Note: the logo reads "Since 2025"; confirm with the client if the opening is in 2026
 
 ## Hosting
-The site runs on Netlify from `BeamX-Solutions/velvet-palms` (`main` deploys automatically) at
-**https://velvetpalms.beamxsolutions.com**.
+The site runs on Vercel from `BeamX-Solutions/velvet-palms` at **https://velvetpalmrestaurant.com**.
 
-Netlify environment variables: `DATABASE_URL`, `ADMIN_USER`, `ADMIN_PASSWORD` (a strong password that does not
-contain "velvetpalms", or Netlify's secret scan fails the build), `SITE_URL=https://velvetpalms.beamxsolutions.com`,
-and optionally `RESEND_API_KEY` and `EMAIL_FROM`.
+Vercel environment variables (Project Settings > Environment Variables, Production): `DATABASE_URL`, `ADMIN_USER`,
+`ADMIN_PASSWORD` (a strong password), `SITE_URL=https://velvetpalmrestaurant.com`, and optionally `RESEND_API_KEY`
+and `EMAIL_FROM`. Redeploy after changing any of them.
 
-**Serving it under a path instead** (e.g. beamxsolutions.com/velvetpalms): set `NEXT_PUBLIC_BASE_PATH=/velvetpalms`
-and `ALLOWED_ORIGINS=beamxsolutions.com`, set `SITE_URL` to the full address, and add a proxy rule to the main site's
-`netlify.toml`, above its catch-all `/*` rule:
-```toml
-[[redirects]]
-  from = "/velvetpalms/*"
-  to = "https://velvetpalms.beamxsolutions.com/velvetpalms/:splat"
-  status = 200
-  force = true
-```
+**Serving it under a path instead** (e.g. example.com/velvetpalm): set `NEXT_PUBLIC_BASE_PATH=/velvetpalm`,
+add the proxying site's host to `ALLOWED_ORIGINS`, and set `SITE_URL` to the full address including the path.

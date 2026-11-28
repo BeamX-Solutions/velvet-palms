@@ -83,7 +83,7 @@ async function storyCard(c: CardData) {
   ctx.fillText(`PARTY OF ${c.party}  ·  ${c.time.toUpperCase()}`, W / 2, 1410);
   ctx.fillText(c.sitting.toUpperCase(), W / 2, 1462);
   ctx.fillStyle = 'rgba(239,231,211,0.6)';
-  ctx.fillText('VELVET PALMS  —  RESTAURANT & LOUNGE', W / 2, 1792);
+  ctx.fillText('VELVET PALM  —  RESTAURANT & LOUNGE', W / 2, 1792);
 
   const blob = await new Promise<Blob | null>((r) => canvas.toBlob(r, 'image/png'));
   if (!blob) return;

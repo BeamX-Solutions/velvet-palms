@@ -16,7 +16,7 @@ function gcalLink(start: Date, code: string) {
   const e = new Date(s.getTime() + 2.5 * 3600_000);
   const f = (d: Date) => d.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
   const q = new URLSearchParams({
-    action: 'TEMPLATE', text: 'Velvet Palms: Opening Night', dates: `${f(s)}/${f(e)}`,
+    action: 'TEMPLATE', text: 'Velvet Palm: Opening Night', dates: `${f(s)}/${f(e)}`,
     details: `Reservation ${code}. Show your QR code at the door.`, location: event.address,
   });
   return `https://calendar.google.com/calendar/render?${q}`;
@@ -48,7 +48,7 @@ export default async function ReservationPage({ params, searchParams }: {
           )}
         </div>
         <div className="ticket">
-          <BrandLogo className="ticket-mark" compact title="Velvet Palms" />
+          <BrandLogo className="ticket-mark" compact title="Velvet Palm" />
           <p className="eyebrow" style={{ justifyContent: 'center' }}>Opening Night</p>
           <h2 style={{ fontSize: '2rem', marginTop: 10 }}>{fmtDate(r.starts_at)}</h2>
           <p className="muted" style={{ margin: '8px 0 0' }}>

@@ -5,7 +5,7 @@ import { event } from '@/lib/config';
 export default function Footer() {
   return (
     <footer className="footer" id="visit">
-      <BrandLogo className="wordmark" title="Velvet Palms Restaurant and Lounge, since 2025" />
+      <BrandLogo className="wordmark" title="Velvet Palm Restaurant and Lounge, since 2025" />
       <p className="mono footer__since">Opening Night · {event.openingNight.dateLabel}</p>
       <Link href="/#reserve" className="btn btn--line">Reserve for opening night</Link>
       <p className="mono footer__note" style={{ marginTop: 0 }}>{event.address}</p>
@@ -14,7 +14,7 @@ export default function Footer() {
         <li><a href={`mailto:${event.email}`}>{event.email}</a></li>
         <li><a href={`https://www.instagram.com/${event.instagram}`} target="_blank" rel="noreferrer">@{event.instagram}</a></li>
       </ul>
-      <p className="footer__legal">© {new Date().getFullYear()} Velvet Palms Restaurant &amp; Lounge. All rights reserved.</p>
+      <p className="footer__legal">© {new Date().getFullYear()} Velvet Palm Restaurant &amp; Lounge. All rights reserved.</p>
     </footer>
   );
 }

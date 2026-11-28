@@ -18,9 +18,9 @@ export default function Nav() {
   return (
     <header className="nav">
       <div className="container nav-inner">
-        <Link href="/#top" className="brand" aria-label="Velvet Palms, back to top">
-          <BrandLogo className="brand-mark" compact title="Velvet Palms" />
-          <span className="brand-word">VELVET PALMS</span>
+        <Link href="/#top" className="brand" aria-label="Velvet Palm, back to top">
+          <BrandLogo className="brand-mark" compact title="Velvet Palm" />
+          <span className="brand-word">VELVET PALM</span>
         </Link>
         <nav className="nav-desktop" aria-label="Main"><Links /></nav>
         <details className="nav-toggle">

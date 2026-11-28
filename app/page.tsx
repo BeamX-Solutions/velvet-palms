@@ -31,7 +31,7 @@ export default async function Home() {
         <PalmFrond className="hero-frond left" />
         <PalmFrond className="hero-frond right" />
         <div className="container">
-          <BrandLogo className="hero-logo" title="Velvet Palms Restaurant and Lounge" />
+          <BrandLogo className="hero-logo" title="Velvet Palm Restaurant and Lounge" />
           <p className="lead">
             An evening of fire, flavour and gold-lit velvet in the heart of Awka.
             Opening Night is {event.openingNight.dateLabel.replace('Saturday, ', '')}.
@@ -58,7 +58,7 @@ export default async function Home() {
             Take a look around.
           </h3>
           <p>
-            Here&rsquo;s the layout of Velvet Palms. Pick an area to see what it&rsquo;s like and who it suits best.
+            Here&rsquo;s the layout of Velvet Palm. Pick an area to see what it&rsquo;s like and who it suits best.
           </p>
         </div>
         <RoomExplorer />

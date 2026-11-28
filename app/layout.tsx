@@ -6,10 +6,10 @@ import { basePath, siteUrl } from '@/lib/config';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: { default: 'Velvet Palms Opening Night | 12 December 2026, Awka', template: '%s | Velvet Palms Opening Night' },
-  description: 'Opening Night at Velvet Palms Restaurant & Lounge, Awka: Saturday 12 December 2026. Two sittings, 100 seats. Reserve yours free.',
+  title: { default: 'Velvet Palm Opening Night | 12 December 2026, Awka', template: '%s | Velvet Palm Opening Night' },
+  description: 'Opening Night at Velvet Palm Restaurant & Lounge, Awka: Saturday 12 December 2026. Two sittings, 100 seats. Reserve yours free.',
   openGraph: {
-    title: 'Velvet Palms Opening Night | 12 December 2026',
+    title: 'Velvet Palm Opening Night | 12 December 2026',
     description: 'Opening Night in Awka. 100 seats. Reserve yours.',
     images: [`${siteUrl}/brand/logo-full.png`],
   },

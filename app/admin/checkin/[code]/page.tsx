@@ -17,7 +17,7 @@ export default async function CheckIn({ params }: { params: Promise<{ code: stri
   return (
     <div className="door-list">
       <div className="checkin">
-        <BrandLogo className="mark" compact title="Velvet Palms" />
+        <BrandLogo className="mark" compact title="Velvet Palm" />
         {!r ? (
           <>
             <h1 className="display" style={{ fontSize: '2.6rem', fontStyle: 'italic' }}>Not on the list.</h1>

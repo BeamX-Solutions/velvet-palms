@@ -1,6 +1,6 @@
 // Edit event details here. Times are West Africa Time (UTC+1).
 export const event = {
-  name: 'Velvet Palms',
+  name: 'Velvet Palm',
   tagline: 'Restaurant & Lounge',
   city: 'Awka, Anambra State',
   openingNight: {
@@ -14,7 +14,7 @@ export const event = {
   phone: '+234 000 000 0000',
   whatsapp: '',
   instagram: 'velvetpalms',
-  email: 'hello@velvetpalms.example',
+  email: 'info@velvetpalmrestaurant.com',
   since: 2025,
   /** From sheet 01 of the architect's drawings: overall width of the room in mm. */
   roomWidthMm: 23400,
@@ -22,7 +22,7 @@ export const event = {
   shortDate: '12.12.26',
 };
 
-/** Path the site is served under, e.g. '/velvetpalms' (set in next.config.mjs). */
+/** Path the site is served under, e.g. '/velvetpalm' (set in next.config.mjs). */
 export const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
 /** Prefixes a public file path (e.g. '/brand/emblem.svg') with the base path. */
 export const asset = (path: string) => `${basePath}${path}`;

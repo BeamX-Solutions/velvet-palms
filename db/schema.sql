@@ -1,4 +1,4 @@
--- Velvet Palms: opening night reservations
+-- Velvet Palm: opening night reservations
 -- Safe to run more than once.
 
 create extension if not exists pgcrypto;

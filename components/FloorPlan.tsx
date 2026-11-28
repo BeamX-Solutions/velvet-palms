@@ -137,7 +137,7 @@ export function FloorPlan({
   onPick: (id: ZoneId) => void;
 }) {
   return (
-    <svg className="plan" viewBox="0 0 1000 646" role="group" aria-label="Floor plan of Velvet Palms">
+    <svg className="plan" viewBox="0 0 1000 646" role="group" aria-label="Floor plan of Velvet Palm">
       {/* Terrace edge, vestibule, and the light partition between hall and booths */}
       <path className="wall wall--thin wall--dash" pathLength={1} d="M20 380V110Q500 -10 980 110V380" />
       <path className="wall wall--thin" pathLength={1} d="M430 160V70H570V160" />

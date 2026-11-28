@@ -16,7 +16,7 @@ export async function sendConfirmation(r: Reservation) {
   const html = `
   <div style="background:#011c13;padding:40px 16px;font-family:Georgia,serif;color:#efe7d3">
     <div style="max-width:520px;margin:0 auto;border:1px solid #6b5a36;padding:36px 28px;text-align:center">
-      <p style="letter-spacing:4px;font-size:12px;color:#b89b5e;margin:0 0 8px">VELVET PALMS</p>
+      <p style="letter-spacing:4px;font-size:12px;color:#b89b5e;margin:0 0 8px">VELVET PALM</p>
       <h1 style="font-weight:normal;font-size:28px;margin:0 0 20px">Your table awaits, ${esc(r.full_name.split(' ')[0])}.</h1>
       <p style="font-size:16px;line-height:1.6;margin:0 0 24px">
         Opening Night &middot; ${fmtDate(r.starts_at)}<br/>
@@ -31,7 +31,7 @@ export async function sendConfirmation(r: Reservation) {
   </div>`;
   try {
     await new Resend(key).emails.send({
-      from: process.env.EMAIL_FROM ?? 'Velvet Palms <onboarding@resend.dev>',
+      from: process.env.EMAIL_FROM ?? 'Velvet Palm <onboarding@resend.dev>',
       to: r.email,
       subject: `Opening Night reservation confirmed: ${r.code}`,
       html,

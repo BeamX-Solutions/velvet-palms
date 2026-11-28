@@ -7,11 +7,11 @@
 export type ImageKey = 'dining' | 'lounge' | 'bar' | 'dish' | 'cocktail' | 'exterior' | 'chef';
 
 export const images: Record<ImageKey, { src: string | null; label: string; alt: string }> = {
-  dining:   { src: null, label: 'Dining room', alt: 'The candlelit dining room at Velvet Palms' },
+  dining:   { src: null, label: 'Dining room', alt: 'The candlelit dining room at Velvet Palm' },
   lounge:   { src: '/images/lounge.jpg', label: 'The lounge', alt: 'Dark green chesterfield booths in a low-lit lounge' },
   bar:      { src: '/images/bar.jpg', label: 'The bar', alt: 'A bartender pouring a drink at a dimly lit bar' },
   dish:     { src: '/images/dish.jpg', label: 'From the kitchen', alt: 'Jollof rice topped with suya-spiced chicken skewers' },
-  cocktail: { src: null, label: 'Cocktails', alt: 'A signature Velvet Palms cocktail' },
-  exterior: { src: null, label: 'Exterior', alt: 'The entrance to Velvet Palms in Awka' },
-  chef:     { src: null, label: 'The kitchen', alt: 'The Velvet Palms kitchen team at work' },
+  cocktail: { src: null, label: 'Cocktails', alt: 'A signature Velvet Palm cocktail' },
+  exterior: { src: null, label: 'Exterior', alt: 'The entrance to Velvet Palm in Awka' },
+  chef:     { src: null, label: 'The kitchen', alt: 'The Velvet Palm kitchen team at work' },
 };

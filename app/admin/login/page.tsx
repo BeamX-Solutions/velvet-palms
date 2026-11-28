@@ -14,7 +14,7 @@ export default async function StaffLogin({ searchParams }: { searchParams: Promi
   return (
     <div className="staff-login">
       <div className="staff-login__card form-card">
-        <BrandLogo className="staff-login__mark" compact title="Velvet Palms" />
+        <BrandLogo className="staff-login__mark" compact title="Velvet Palm" />
         <p className="eyebrow">Staff only</p>
         <h1 className="display">The door</h1>
         <p className="staff-login__lede">
