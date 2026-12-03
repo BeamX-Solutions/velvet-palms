@@ -30,12 +30,14 @@ export async function sendConfirmation(r: Reservation) {
     </div>
   </div>`;
   try {
-    await new Resend(key).emails.send({
+    // The SDK returns { error } instead of throwing for API failures (bad key, unverified domain).
+    const { error } = await new Resend(key).emails.send({
       from: process.env.EMAIL_FROM ?? 'Velvet Palm <onboarding@resend.dev>',
       to: r.email,
       subject: `Opening Night reservation confirmed: ${r.code}`,
       html,
     });
+    if (error) console.error(`email failed for ${r.code}`, error);
   } catch (e) {
     console.error('email failed', e); // never block the booking on email
   }
