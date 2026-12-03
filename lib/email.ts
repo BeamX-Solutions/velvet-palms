@@ -29,13 +29,30 @@ export async function sendConfirmation(r: Reservation) {
       <p style="font-size:12px;color:#9d9583;margin:28px 0 0">${esc(event.city)}</p>
     </div>
   </div>`;
+  // A plain-text part alongside the HTML: HTML-only mail scores worse with spam filters.
+  const text = [
+    `Your table awaits, ${r.full_name.split(' ')[0]}.`,
+    '',
+    `Velvet Palm Opening Night, ${fmtDate(r.starts_at)}`,
+    `${r.sitting_label} at ${fmtTime(r.starts_at)}, ${r.party_size} ${r.party_size === 1 ? 'guest' : 'guests'}`,
+    '',
+    `Reservation code: ${r.code}`,
+    'Show this code at the door.',
+    `Dress code: ${event.openingNight.dressCode}`,
+    '',
+    `View or cancel your reservation: ${link}`,
+    '',
+    event.city,
+  ].join('\n');
   try {
     // The SDK returns { error } instead of throwing for API failures (bad key, unverified domain).
     const { error } = await new Resend(key).emails.send({
       from: process.env.EMAIL_FROM ?? 'Velvet Palm <onboarding@resend.dev>',
       to: r.email,
       subject: `Opening Night reservation confirmed: ${r.code}`,
+      replyTo: event.email,
       html,
+      text,
     });
     if (error) console.error(`email failed for ${r.code}`, error);
   } catch (e) {
