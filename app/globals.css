@@ -343,7 +343,10 @@ html.js .reveal.in > :nth-child(3) { transition-delay: 0.16s; }
 .meter i { display: block; height: 100%; background: var(--gold); }
 
 /* ticket */
+/* No site footer under a ticket (its "Reserve" button makes no sense once booked): the page fills the screen instead. */
+body:has(.ticket-page) .footer { display: none; }
 .ticket-page {
+  min-height: calc(100vh - 79px); min-height: calc(100dvh - 79px);
   padding: clamp(60px, 9vw, 120px) 0;
   background:
     radial-gradient(ellipse 80% 60% at 20% 0%, rgba(21, 74, 54, 0.55), transparent 60%),
