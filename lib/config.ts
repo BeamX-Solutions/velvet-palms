@@ -4,8 +4,8 @@ export const event = {
   tagline: 'Restaurant & Lounge',
   city: 'Awka, Anambra State',
   openingNight: {
-    dateISO: process.env.NEXT_PUBLIC_OPENING_DATE ?? '2026-12-12T18:30:00+01:00',
-    dateLabel: 'Saturday, 12 December 2026',
+    dateISO: process.env.NEXT_PUBLIC_OPENING_DATE ?? '2026-12-19T18:30:00+01:00',
+    dateLabel: 'Saturday, 19 December 2026',
     totalSeats: 100,
     maxPartySize: 6,
     dressCode: 'Evening elegance. Think velvet, gold and your finest.',
@@ -19,7 +19,7 @@ export const event = {
   /** From sheet 01 of the architect's drawings: overall width of the room in mm. */
   roomWidthMm: 23400,
   /** Short date for the nav and place card. */
-  shortDate: '12.12.26',
+  shortDate: '19.12.26',
 };
 
 /** Path the site is served under, e.g. '/velvetpalm' (set in next.config.mjs). */

@@ -57,7 +57,7 @@ npm run dev                       # http://localhost:3000
 - **Brand**: colours and fonts are CSS variables at the top of `app/globals.css`; logo files are in `public/brand/`.
 
 ## Before launch checklist
-- [ ] Confirm opening date and sitting times (currently 12 Dec 2026, 6:30 PM and 9:00 PM)
+- [ ] Confirm opening date and sitting times (currently 19 Dec 2026, 6:30 PM and 9:00 PM)
 - [ ] Real address, phone, email, Instagram handle in `lib/config.ts`
 - [ ] Real photos and final menu
 - [ ] Strong `ADMIN_PASSWORD` for the built-in owner login (keep it to the organisers)

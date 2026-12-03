@@ -6,7 +6,7 @@ export type CardData = {
   party: number;
   sitting: string; // e.g. "First sitting"
   time: string; // e.g. "6:30 pm"
-  date: string; // e.g. "Saturday, 12 December 2026"
+  date: string; // e.g. "Saturday, 19 December 2026"
 };
 
 /** Draws a 9:16 card for stories and saves or shares it. */

@@ -90,12 +90,12 @@ begin
 end;
 $$;
 
--- Default sittings for opening night: 12 December 2026 (WAT, UTC+1), 50 seats each = 100 total.
+-- Default sittings for opening night: 19 December 2026 (WAT, UTC+1), 50 seats each = 100 total.
 -- Edit times/capacity here or directly in the table.
 insert into sittings (label, starts_at, capacity)
 select * from (values
-  ('First sitting',  timestamptz '2026-12-12 18:30:00+01', 50),
-  ('Second sitting', timestamptz '2026-12-12 21:00:00+01', 50)
+  ('First sitting',  timestamptz '2026-12-19 18:30:00+01', 50),
+  ('Second sitting', timestamptz '2026-12-19 21:00:00+01', 50)
 ) v
 where not exists (select 1 from sittings);
 
